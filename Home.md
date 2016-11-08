@@ -3,7 +3,7 @@ This wiki is available only in russian, but I will translate it soon.
 
 ##Содержание
 
-1. О проекте Blockster
+1. [О проекте Blockster](О проекте Blockster)
 2. Системные требования и установка
 3. Терминология проекта
 3. Схема прохождения запроса и построения страницы
