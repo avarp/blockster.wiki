@@ -1,5 +1,5 @@
 #Welcome to the Blockster wiki
-This wiki is available only in russian, but I will translate it soon.
+This wiki is available only in russian, but maybe you can help me with translations?
 
 ##Содержание
 
