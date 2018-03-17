@@ -1,7 +1,4 @@
-#Welcome to the Blockster wiki
-This wiki is available only in russian, but maybe you can help me with translations?
-
-##Содержание
+#Contents
 
 0. [О проекте Blockster](О-проекте-Blockster)
 0. [Системные требования и установка](Системные-требования-и-установка)
